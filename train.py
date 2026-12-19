@@ -2,7 +2,7 @@ import pandas as pd
 import joblib
 from sklearn.linear_model import LinearRegression
 
-df = pd.read_csv(r"C:\Users\adity\OneDrive\Desktop\GCP_12\ML OPS\data.csv")
+df = pd.read_csv("data.csv")
 
 x=df[['hours']]
 y=df['marks']
